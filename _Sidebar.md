@@ -1,4 +1,4 @@
-- [Getting Started](Getting-started)
-- [Creating a structure config](Creating-a-structure-config)
-- [Loading a datapack](Loading-a-datapack)
-- [Old Wiki](https://example.com)
+- [Getting Started](1.-Getting-started)
+- [Creating a structure config](2.-Creating-a-structure-config)
+- [Loading a datapack](3.-Loading-a-datapack)
+- [Old Wiki](https://github.com/Cristelknight999/Cristel-Lib/blob/1.20/README.md)
