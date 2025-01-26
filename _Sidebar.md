@@ -1,0 +1,4 @@
+- [Getting Started](Getting-started)
+- [Creating a structure config](Creating-a-structure-config)
+- [Loading a datapack](Loading-a-datapack)
+- [Old Wiki](https://example.com)
