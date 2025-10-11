@@ -1,4 +1,6 @@
 - [Getting Started](1.-Getting-started)
 - [Creating a structure config](2.-Creating-a-structure-config)
 - [Loading a datapack](3.-Loading-a-datapack)
+- [Creating a standard config](4.-Creating-a-standard-config-(with-java-code))
+- [Controlling Structure Auto Config](5.-Controlling-Structure-Auto-Config-(for-Mod-Authors))
 - [Old Wiki](https://github.com/Cristelknight999/Cristel-Lib/blob/1.20/README.md)
